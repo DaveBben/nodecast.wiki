@@ -1,0 +1,1 @@
+how could i use my google home mini with this ?
